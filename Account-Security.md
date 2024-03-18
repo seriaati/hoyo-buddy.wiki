@@ -19,7 +19,7 @@ Similarly, when you visit the HoYoLAB website, it gives your browser a "cookie."
 Hoyo Buddy requests users to provide their Cookies. By obtaining your Cookies, Hoyo Buddy can simulate requests to HoYoLAB using *your* identity, thereby accessing information such as real-time notes, Spiral Abyss overviews, and more. In essence, HoYoLAB identifies the requester based on Cookies, and Hoyo Buddy utilizes your Cookies to inform HoYoLAB that the requester is *you*, consequently gaining access to the information stored in your account.
 
 ## Questions Related to Account Security
-## Do You Have Access to My Account?
+### Do You Have Access to My Account?
 
 For HoYoLAB accounts, yes ✅. However, for **game** accounts, no ❌. Hoyoverse employs stringent security protocols for game accounts, ensuring that game logins differ significantly from typical website logins. Consequently, using Cookies to mimic requests and gain access to games with your identity is not feasible. Put simply, my access is limited to the information visible on HoYoLAB; anything beyond that remains inaccessible.
 
