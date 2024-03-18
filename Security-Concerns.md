@@ -1,1 +1,0 @@
-Hoyo Buddy is open-source, and you can confirm account processing procedures by yourself via reading the source code.
