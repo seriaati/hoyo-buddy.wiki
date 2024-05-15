@@ -5,7 +5,7 @@
 If you selected "Add to Server" in the previous step, select the server you want to add it to, then click "Continue", then click "Authorize".
 
 ## What are User Apps?
-If you installed HB as a user app, you can use it in:
+If you installed Hoyo Buddy as a user app, you can use it in:
 1. Other servers that **don't** have Hoyo Buddy invited
 2. DM channels with your friends
 3. Group DM channels with your friends
