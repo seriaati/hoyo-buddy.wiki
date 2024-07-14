@@ -1,5 +1,5 @@
 # Installing Hoyo Buddy
-1. Click on [this link](https://dub.sh/hb-invite).
+1. Click on [this link](https://dub.sh/hb-invite), if you can't access it, try [this one](https://discord.com/oauth2/authorize?client_id=1000045812522430626).
 2. Select "Try it Now" if you want to install Hoyo Buddy as a user app, or "Add to Server" if you want to add Hoyo Buddy to a server that you are an administrator of.
 3. If you selected "Try it Now", simply click on "Authorize".  
 If you selected "Add to Server" in the previous step, select the server you want to add it to, then click "Continue", then click "Authorize".
