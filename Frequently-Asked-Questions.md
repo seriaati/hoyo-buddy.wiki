@@ -21,3 +21,6 @@ To save resources, UI (user interface) elements expire after 3 minutes. To avoid
 
 # Why do I get "Cookie Token Expired" errors with code redemption related features, even though other features (like auto daily check-in) work just fine?
 To put simply, Hoyoverse uses a special cookie (cookie token) for code redemption that expires very quickly (3 days to be exact). As far as I know, cookie token is **only** used in code redemption, so that's why other features still work. To refresh your cookie token, you need to re-add your accounts using `/accounts`, which gets a fresh cookie token from Hoyoverse. However, this cookie token will still expire after 3 days; therefore, to avoid the hassle, you can add your accounts through the email and password method, so Hoyo Buddy can refresh your cookie token automatically through the same technique used by Hoyoverse.
+
+# Why do I see "interaction failed" error?
+Most of the time this is caused by bot restarts (to apply code updates), and you just need to re-type the command again. However, if this keeps on happening, that means something is broken and you should notify the developer via /feedback.
