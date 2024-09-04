@@ -1,6 +1,6 @@
 # Try out Hoyo Buddy
 You can use Hoyo Buddy without inviting it to any servers.  
-1. Find the activity launcher in your chat bar and click on it.  
+1. On Discord, find the activity launcher in your chat bar and click on it.  
 
 | Mobile  | Desktop |
 | ------------- | ------------- |
@@ -12,7 +12,7 @@ You can use Hoyo Buddy without inviting it to any servers.
 ![image](https://github.com/user-attachments/assets/dcd7c8b1-8112-4ffb-829a-a92d8b1e81bf)  
 4. (optional) Use the `/accounts` command to link your Hoyoverse accounts with Hoyo Buddy.  
   
-If you want, you can still invite Hoyo Buddy to your Discord server by clicking on the bot's profile picture and select "Add App"
+If you want, you can invite Hoyo Buddy to your Discord server by clicking on the bot's profile picture and select "Add App"
 ![image](https://github.com/user-attachments/assets/f3db7974-0f77-4fb5-878e-5c8447117510)
 
 ## Post-Set Up
