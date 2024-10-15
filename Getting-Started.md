@@ -1,5 +1,5 @@
 # Try out Hoyo Buddy
-You can use Hoyo Buddy without inviting it to any servers.  
+You can use Hoyo Buddy **without** inviting it into any Discord servers.  
 1. On Discord, find the activity launcher in your chat bar and click on it.  
 
 | Mobile  | Desktop |
