@@ -1,5 +1,7 @@
 # Try out Hoyo Buddy
 You can use Hoyo Buddy **without** inviting it into any Discord servers.  
+> [!CAUTION]  
+> The activity launcher is currently broken! Click on [this link](https://discord.com/application-directory/1000045812522430626) to install Hoyo Buddy.
 1. On Discord, find the activity launcher in your chat bar and click on it.  
 
 | Mobile  | Desktop |
