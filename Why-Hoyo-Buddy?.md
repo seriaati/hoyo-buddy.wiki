@@ -2,7 +2,7 @@
 There are numerous Hoyoverse-related Discord bots on the market, so why choose Hoyo Buddy? What makes Hoyo Buddy ***stand out*** from the others, including the ones you might already be using?
 
 # It Combines Everything
-Hoyo Buddy is designed from the ground up to support all (current and future) popular Hoyoverse games. With Hoyo Buddy's multi-account system, you only need one bot to manage all your accounts and access all features. Additionally, if you have multiple accounts for the same game, you can access them all with a single command.
+Hoyo Buddy is designed from the ground up to support all (current and future) Hoyoverse games. With Hoyo Buddy's multi-account system, you only need one bot to manage all your accounts and access all features. Additionally, if you have multiple accounts for the same game, you can access them all with a single command.
 
 # It is Free
 Hoyo Buddy is completely free. We understand the frustration when developers lock fundamental features (like custom art for character build cards) behind a paywall, essentially forcing you to pay. That's why we never lock any features behind a paywall. Everything on Hoyo Buddy is free—there are no "premium" features or perks.
