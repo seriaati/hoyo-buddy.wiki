@@ -1,21 +1,16 @@
 # Try out Hoyo Buddy
 You can use Hoyo Buddy **without** inviting it into any Discord servers.  
-> [!CAUTION]  
-> The activity launcher is currently broken! Click on [this link](https://discord.com/application-directory/1000045812522430626) to install Hoyo Buddy.
-1. On Discord, find the activity launcher in your chat bar and click on it.  
+If you need help setting up Hoyo Buddy, please join our [Discord server](https://link.seria.moe/hb-dc).
 
-| Mobile  | Desktop |
-| ------------- | ------------- |
-| ![](https://github.com/user-attachments/assets/e1316374-c70e-45fc-81ac-7ceeec75c468) | ![](https://github.com/user-attachments/assets/b5fe71c8-3100-4882-a8b1-dffbbda05b02)|  
+1. Click on [this link](https://discord.com/application-directory/1000045812522430626).
 
-2. Search for "hoyo buddy".  
-![image](https://github.com/user-attachments/assets/a0a3d00b-b3a7-49d9-aca4-a102fe45cb70)  
-3. Click on the first result, you can now access any commands from Hoyo Buddy.  
-![image](https://github.com/user-attachments/assets/dcd7c8b1-8112-4ffb-829a-a92d8b1e81bf)  
-4. (optional) Use the `/accounts` command to link your Hoyoverse accounts with Hoyo Buddy.  
-  
-If you want, you can invite Hoyo Buddy to your Discord server by clicking on the bot's profile picture and select "Add App"
-![image](https://github.com/user-attachments/assets/f3db7974-0f77-4fb5-878e-5c8447117510)
+2. Click on "Get App".  
+![image](https://github.com/user-attachments/assets/33b485bc-4c18-4abb-85c8-a136b9833c19)
+
+3. Select the option you want.  
+![image](https://github.com/user-attachments/assets/0c3d09cb-a72a-44bf-b02a-a33869c90ba1)
+
+4. (optional) Use the `/accounts` command to link your Hoyoverse accounts with Hoyo Buddy.
 
 ## Post-Set Up
 After setting up your account(s), you can toggle feature like auto daily check-in and auto code redemption for individual accounts.  
