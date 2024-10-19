@@ -2,15 +2,14 @@
 You can use Hoyo Buddy **without** inviting it into any Discord servers.  
 If you need help setting up Hoyo Buddy, please join our [Discord server](https://link.seria.moe/hb-dc).
 
-1. Click on [this link](https://discord.com/application-directory/1000045812522430626).
+1. Click on [this link](https://discord.com/oauth2/authorize?client_id=1000045812522430626).
 
-2. Click on "Get App".  
-![image](https://github.com/user-attachments/assets/33b485bc-4c18-4abb-85c8-a136b9833c19)
-
-3. Select the option you want.  
+2. Select the option you want.  
 ![image](https://github.com/user-attachments/assets/0c3d09cb-a72a-44bf-b02a-a33869c90ba1)
 
-4. (optional) Use the `/accounts` command to link your Hoyoverse accounts with Hoyo Buddy.
+3. (optional) Use `/accounts` to add your Hoyoverse accounts to Hoyo Buddy.  
+
+Read more: [Is Hoyo Buddy safe?](https://github.com/seriaati/hoyo-buddy/wiki/Account-Security)
 
 ## Post-Set Up
 After setting up your account(s), you can toggle feature like auto daily check-in and auto code redemption for individual accounts.  
