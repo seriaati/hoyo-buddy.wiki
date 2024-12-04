@@ -7,7 +7,8 @@ If you need help setting up Hoyo Buddy, please join our [Discord server](https:/
 2. Select the option you want.  
 ![image](https://github.com/user-attachments/assets/0c3d09cb-a72a-44bf-b02a-a33869c90ba1)
 
-3. (optional) Use `/accounts` to add your Hoyoverse accounts to Hoyo Buddy.  
+3. Go to Discord and type `/`, then select Hoyo Buddy's icon (blue and red triangles). You should now see all available commands of Hoyo Buddy, select any command to run it.
+![image](https://github.com/user-attachments/assets/6960be6c-8b51-49fd-93ae-bad4dad6822b)
 
 Read more: [Is Hoyo Buddy safe?](https://github.com/seriaati/hoyo-buddy/wiki/Account-Security)
 
