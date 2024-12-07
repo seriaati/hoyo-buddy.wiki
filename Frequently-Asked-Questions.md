@@ -20,7 +20,7 @@ I won't provide any assistance to self-hosting, but with enough technical skills
 To save resources, UI (user interface) elements expire after 10 minutes. To avoid confusion, UI elements are disabled when they expire.
 
 # "Too many requests" error when trying to add accounts using email & password method
-Most of the time, this issue is just temporary, wait for 30 minutes then try again. If the error still shows, you're account may be "soft-locked", please read the guide below closely.  
+Most of the time, this issue is just temporary, wait for 30 minutes then try again. If the error still shows, you're account may be "soft-locked", please read the guide below closely (Note: A user reported that their account is automatically unlocked after waiting for 5 days.)  
 1. First, please **DO NOT** reset your account's password, this won't solve the issue and will only make it worse.  
 2. Second, please **STOP** trying to login on HoYoLAB/Hoyo Buddy/in-game with your email/username and password.
   
