@@ -25,8 +25,8 @@ Most of the time, this issue is just temporary, wait for 30 minutes then try aga
 2. Second, please **STOP** trying to login on HoYoLAB/Hoyo Buddy/in-game with your email/username and password.
   
 Are you still logged in in your games (Genshin, ZZZ, etc.)?
-- Yes: First, [send an email to customer service](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions/_edit#sending-an-email-to-the-customer-service). Then try [DevTools](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions/_edit#logging-in-with-devtools) or [email instead of username](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions/_edit#logging-in-with-email-instead-of-username) to login on Hoyo Buddy.
-- No: See [trying to login into your games](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions/_edit#trying-to-login-into-your-games).
+- Yes: First, [send an email to customer service](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions#sending-an-email-to-the-customer-service). Then try [DevTools](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions#logging-in-with-devtools) or [email instead of username](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions#logging-in-with-email-instead-of-username) to login on Hoyo Buddy.
+- No: See [trying to login into your games](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions#trying-to-login-into-your-games).
 
 ## Logging in with email instead of username
 A user discovered that if you have been logging in with your username, logging in with email can bypass the error message. Likewise, if you have been logging with your email, try logging in with your username.
@@ -36,12 +36,12 @@ If you have a PC/laptop device, you can login using the DevTools method, the but
 
 ## Trying to login into your games
 Is your Hoyoverse account linked to any social medias (Google, X, etc.)?
-- Yes: Login to your games with the social media linked. Then, [send an email to customer service](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions/_edit#sending-an-email-to-the-customer-service). Next, try [DevTools](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions/_edit#logging-in-with-devtools) or [email instead of username](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions/_edit#logging-in-with-email-instead-of-username) to login on Hoyo Buddy.
+- Yes: Login to your games with the social media linked. Then, [send an email to customer service](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions#sending-an-email-to-the-customer-service). Next, try [DevTools](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions#logging-in-with-devtools) or [email instead of username](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions#logging-in-with-email-instead-of-username) to login on Hoyo Buddy.
 - No: See below.
   
 Are you logged in at the [Hoyoverse account center](https://account.hoyoverse.com)?
-- Yes: Link your account to a social media and login to your games with it. Then, [send an email to customer service](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions/_edit#sending-an-email-to-the-customer-service). Next, try [DevTools](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions/_edit#logging-in-with-devtools) or [email instead of username](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions/_edit#logging-in-with-email-instead-of-username) to login on Hoyo Buddy.
-- No: Try [this](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions/_edit#logging-in-with-email-instead-of-username), if it doesn't work, [send an email to customer service](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions/_edit#sending-an-email-to-the-customer-service) then wait patiently for their response. Sorry, but you can't access your game account for now.
+- Yes: Link your account to a social media and login to your games with it. Then, [send an email to customer service](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions#sending-an-email-to-the-customer-service). Next, try [DevTools](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions#logging-in-with-devtools) or [email instead of username](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions#logging-in-with-email-instead-of-username) to login on Hoyo Buddy.
+- No: Try [this](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions#logging-in-with-email-instead-of-username), if it doesn't work, [send an email to customer service](https://github.com/seriaati/hoyo-buddy/wiki/Frequently-Asked-Questions#sending-an-email-to-the-customer-service) then wait patiently for their response. Sorry, but you can't access your game account for now.
 
 ## Sending an email to the customer service
 Email address: hoyolab@hoyoverse.com  
