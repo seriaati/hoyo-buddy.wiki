@@ -1,1 +1,1 @@
-# This page is moved to [here](https://hb-docs.seria.moe/docs/Getting-Started)
+# This page is moved to the [documentation](https://hb-docs.seria.moe/docs/Getting-Started)
