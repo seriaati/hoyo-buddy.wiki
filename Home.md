@@ -1,1 +1,1 @@
-# The Wiki is [moved](https://hb-docs.seria.moe/docs/intro)
+# The Wiki is moved to the [documentation](https://hb-docs.seria.moe/docs/intro)
