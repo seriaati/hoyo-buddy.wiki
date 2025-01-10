@@ -1,1 +1,1 @@
-# This page is moved to the [documentation](https://hb-docs.seria.moe/docs/Login-Workflow)
+# This page is moved to the [documentation site](https://hb-docs.seria.moe/docs/Login-Workflow)
