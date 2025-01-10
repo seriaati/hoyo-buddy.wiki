@@ -1,2 +1,1 @@
-Welcome to the Hoyo Buddy wiki!  
-If you have any questions, feel free to join our [Discord server](https://dsc.gg/hoyo-buddy).
+# The Wiki is [moved](https://hb-docs.seria.moe/docs/intro)
